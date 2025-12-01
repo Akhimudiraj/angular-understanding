@@ -1,0 +1,31 @@
+<p>databind works!</p>
+
+{{company}} corporation is an american nformation technology sevices 
+{{company}} acquired technology consulting company insource for $7.3 million 
+{{company}} acquired, {{company}} acquired Tradetech consulting 
+{{company}} acquired bright
+
+<hr>
+<p>My name is : {{myname}}</p>
+<input type="text" #uname [(ngModel)]="myname">
+<input type="submit" (click)="xyz(uname.value)">
+<hr>
+
+<div>
+    Principle : <input type="text" #p>
+    Rate of Int : <input type="text"  #r value={{roi}} disabled>
+    <select (change)="loantype($event)">
+        <option value="car">Car</option>
+        <option value="home">Home</option>
+        <option value="personal">personal</option>
+    </select>
+    <br>
+    Time : <input type="text" #t> <br>
+
+    Total: <input type="text" value={{total}} > <br>
+
+    EMI : <input type="text" value={{emi}} > <br><br>
+
+    <input type="submit" value="CALCULATE" (click)="cal(p.value,r.value,t.value)" >
+    
+</div>

@@ -1,0 +1,52 @@
+<p>demo works!</p>
+---------------------------attribute----------------
+
+<div [ngClass]="{'bgclr':true,'bdr':true}">
+    angular applies Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste aliquid veniam doloremque cumque aliquam. Sequi nostrum ducimus assumenda mollitia ut, quibusdam blanditiis deleniti voluptas! Dolorem debitis neque eligendi reprehenderit eius.
+</div>
+
+<div [ngClass]="{'bgclr':false,'bdr':true}">
+    angular applies Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste aliquid veniam doloremque cumque aliquam. Sequi nostrum ducimus assumenda mollitia ut, quibusdam blanditiis deleniti voluptas! Dolorem debitis neque eligendi reprehenderit eius.
+</div>
+
+<div [ngClass]="{'bgclr':true,'bdr':false}">
+    angular applies Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste aliquid veniam doloremque cumque aliquam. Sequi nostrum ducimus assumenda mollitia ut, quibusdam blanditiis deleniti voluptas! Dolorem debitis neque eligendi reprehenderit eius.
+</div>
+
+
+
+
+----------------------------------structural----------
+<div *ngIf="true">
+    <h1>signup</h1>
+</div>
+
+<div *ngIf="abc">
+    <h1>Login</h1>
+</div>
+
+<ul  *ngFor="let employee of emp">
+    <li>{{employee}}</li>
+</ul>
+
+<hr>
+
+<input type="text" #fru>
+<input type="submit" (click)="addFruit(fru.value)">
+
+<ul *ngFor="let f of fruits">
+    <li>{{f}}</li>
+</ul>
+
+<select [(ngModel)]="color">
+<option value="red">Red</option>
+<option value="green">Green</option>
+<option value="blue">Blue</option>
+
+</select>
+
+<div [ngSwitch]="color">
+    <p *ngSwitchCase="'red'" style="color: red;">Red color</p>
+     <p *ngSwitchCase="'green'" style="color: green;">Green color</p>
+      <p *ngSwitchCase="'blue'" style="color: blue;">Blue color</p>
+</div>
